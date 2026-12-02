@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "equity-derivatives"
+version = "0.1.0"
+description = "SPY options research, historical backtesting, and read-only paper trading tools"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+include = ["equity_derivatives*"]
+
+[tool.pytest.ini_options]
+testpaths = ["equity_derivatives/tests"]
+python_files = ["test_*.py"]

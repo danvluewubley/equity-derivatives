@@ -1,0 +1,11 @@
+alpaca-py
+arch
+matplotlib
+numpy
+pandas
+pandas-market-calendars
+plotly
+python-dotenv
+requests
+scipy
+streamlit

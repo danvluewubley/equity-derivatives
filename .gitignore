@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.py[cod]
+
+# Local data and generated artifacts
+/data/
+/reports/
+/runtime/
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.log

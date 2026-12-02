@@ -120,7 +120,7 @@ The implementation lives in `equity_derivatives/`, grouped by domain. Command-li
 - `scripts/test_paper_integration.py` — offline, isolated paper-desk integration checks.
 - `scripts/test_expanded_risk.py` — focused expanded-risk stress test.
 
-Run package modules directly with `py -m equity_derivatives.<area>.<module>`, or use the corresponding script in `scripts/`.
+Run package modules directly with `py -m equity_derivatives.area.module` (replace `area` and `module` with actual package and module names), or use the corresponding script in `scripts/`.
 
 ## Setup
 
@@ -129,7 +129,7 @@ Create and activate a virtual environment, then install dependencies (Windows Po
 ```powershell
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
-py -m pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 Copy `.env.example` to `.env` only when market-data or Alpaca paper credentials are required. `.env` is ignored by Git. Never commit credentials. Appropriate OPRA/SIP entitlements are required for execution-qualified market data; indicative or stale data is preview-only.
@@ -207,6 +207,3 @@ The offline end-to-end integration suite passed with synthetic fills and without
 - Live data and journal snapshots may be stale or asynchronous; failed validation blocks new execution.
 
 **Research and paper trading only.** This project does not establish profitable live trading or constitute investment advice.
-#   e q u i t y - d e r i v a t i v e s  
- #   e q u i t y - d e r i v a t i v e s  
- 
